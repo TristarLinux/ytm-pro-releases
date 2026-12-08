@@ -1,0 +1,17 @@
+{
+  "apps": [
+    {
+      "id": "com.ytm.pro.android",
+      "url": "https://github.com/TristarLinux/ytm-pro-releases",
+      "author": "TristarLinux",
+      "name": "YouTube Music Pro",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"\",\"filterReleaseNotesByRegEx\":\"\",\"verifyLatestTag\":false,\"dontSortReleasesList\":false,\"useLatestAssetDateAsReleaseDate\":false,\"trackOnly\":false,\"versionExtractionRegEx\":\"\",\"matchGroupToUse\":\"\",\"versionDetection\":true,\"releaseDateAsVersion\":false,\"useVersionCodeAsOSVersion\":false,\"apkFilterRegEx\":\"android-arm64\\\\.apk$\",\"invertAPKFilter\":false,\"autoApkFilterByArch\":true,\"appName\":\"YouTube Music Pro\",\"shizukuPretendToBeGooglePlay\":false,\"exemptFromBackgroundUpdates\":false,\"skipUpdateNotifications\":false,\"about\":\"YouTube Music Pro for Android (lean arm64-v8a build)\"}",
+      "overrideSource": "GitHub",
+      "pinned": false,
+      "categories": [
+        "Music"
+      ]
+    }
+  ]
+}
